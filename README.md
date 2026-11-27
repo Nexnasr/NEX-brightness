@@ -68,15 +68,6 @@
 
 ---
 
-## البناء من المصدر
-
-C# (WinForms) يُجمَّع بمترجم **csc.exe** المدمج في ويندوز — بدون Visual Studio
-وبدون .NET SDK وبدون إنترنت:
-
-```powershell
-cd GammaTray
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-```
 
 المتطلبات: ويندوز 7 SP1 أو أحدث مع .NET Framework 4.0+ (مثبت افتراضياً في
 ويندوز 8 / 10 / 11).
@@ -116,9 +107,8 @@ v = (v - 0.5) × contrast + 0.5     ← تباين حول الرمادي الم�
 
 ```
 NEX brightness.exe         ← التطبيق (ملف واحد، هذا كل ما تحتاجه)
-GammaTray/                 ← مجلد التطوير (يمكن حذفه)
+NEX brightness/                 ← مجلد التطوير (يمكن حذفه)
 ├─ NEX brightness.exe
-├─ build.ps1
 ├─ README.md
 ├─ docs/{panel,editor,toast}.png
 └─ src/
@@ -132,7 +122,4 @@ GammaTray/                 ← مجلد التطوير (يمكن حذفه)
 ## إلغاء التثبيت
 
 1. «خروج» من قائمة الأيقونة.
-2. احذف `NEX brightness.exe`.
-3. إن فعّلت البدء التلقائي: أزله من القائمة قبل الحذف، أو احذف القيمة
-   `NEX brightness` من `HKCU\Software\Microsoft\Windows\CurrentVersion\Run`.
-4. اختياري: احذف مفتاح `HKCU\Software\NEXBrightness`.
+2. احذف `NEX brightness.exe
