@@ -33,8 +33,3 @@ A lightweight, fast Windows system tray utility for adjusting screen **Brightnes
 * Windows 7 or later (Windows 10 / 11 recommended)
 * [.NET Framework 4.x Developer Pack](https://dotnet.microsoft.com/)
 * Visual Studio 2019 / 2022 (or `csc.exe` / MSBuild)
-
-### Steps
-```bash
-git clone [https://github.com/Nexnasr/NEX-brightness.git](https://github.com/Nexnasr/NEX-brightness.git)
-cd NEXbrightness
