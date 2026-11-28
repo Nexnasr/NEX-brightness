@@ -17,7 +17,7 @@ A lightweight, fast Windows system tray utility for adjusting screen **Brightnes
 
 ## 📥 Download & Installation
 
-1. Go to the [**Releases**](https://github.com/YOUR-USERNAME/NEXbrightness/releases) page.
+1. Go to the [**Releases**](https://github.com/Nexnasr/NEX-brightness/releases) page.
 2. Download the latest `NEXbrightness.exe` (or `.zip` archive).
 3. Run `NEXbrightness.exe` — no installation required. Look for the sun icon in your Windows System Tray (bottom-right corner).
 
@@ -36,5 +36,5 @@ A lightweight, fast Windows system tray utility for adjusting screen **Brightnes
 
 ### Steps
 ```bash
-git clone [https://github.com/YOUR-USERNAME/NEXbrightness.git](https://github.com/YOUR-USERNAME/NEXbrightness.git)
+git clone [https://github.com/Nexnasr/NEX-brightness.git](https://github.com/Nexnasr/NEX-brightness.git)
 cd NEXbrightness
